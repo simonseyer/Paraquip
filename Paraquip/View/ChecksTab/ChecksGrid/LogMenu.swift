@@ -6,6 +6,7 @@
 //
 
 import SwiftUI
+import CoreData
 
 struct LogMenu: View {
 
@@ -40,6 +41,10 @@ struct LogMenu: View {
             NextCheckButton(urgency: equipment.checkUrgency) {
                 action(.create)
             }
+
+            divider
+            EquipmentLogShareLink(equipment: equipment, checkLog: checkLog)
+                .padding()
 
             ForEach(checkLog) { logEntry in
                 divider
