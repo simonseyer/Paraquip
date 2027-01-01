@@ -58,6 +58,7 @@
 "Next check" = "Nächster Check";
 "Log check" = "Check eintragen";
 "Check Log" = "Check Buch";
+"Export log as PDF" = "Checkbuch als PDF exportieren";
 "No check logged" = "Noch kein Check";
 "by %@" = "von %@";
 "Size %@" = "Größe %@";

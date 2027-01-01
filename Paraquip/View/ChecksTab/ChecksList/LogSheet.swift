@@ -45,6 +45,11 @@ struct LogSheet: View {
             }
         }
         .navigationTitle("\(equipment.brandName) \(equipment.equipmentName)")
+        .toolbar {
+            ToolbarItem(placement: .primaryAction) {
+                EquipmentLogShareLink(equipment: equipment, checkLog: checkLog)
+            }
+        }
         .sheet(item: $editLogEntryOperation) { operation in
             NavigationStack {
                 LogEntryView(logEntry: operation.object)
